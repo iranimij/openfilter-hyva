@@ -53,7 +53,7 @@ jobs:
       GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
     steps:
       - uses: actions/checkout@v7
-      - uses: extdn/github-actions-m2/magento-phpstan/8.3@98c07d7738dc0a337c51fe608f9bbf48b83baee2
+      - uses: extdn/github-actions-m2/magento-phpstan/8.3@7b82d20c7a85a7f73cdc338d9f0d8c44b86d351f
         with:
           composer_name: ${{ env.COMPOSER_NAME }}
           phpstan_level: 6
